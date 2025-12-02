@@ -29,6 +29,8 @@
 ##
 [![My Skills](https://skillicons.dev/icons?i=devto,linux,py,c,js,fastapi,php,mysql,bash,vscode,aws,rabbitmq,nginx,docker,git&theme=light)](#)
 
+<!--START_SECTION:badges-->
+<!--END_SECTION:badges-->
 
 
 <a href="#"><img src="https://github.com/adrianoifnmg/adrianoifnmg/blob/main/icons/dino.gif" align="center"></a>
