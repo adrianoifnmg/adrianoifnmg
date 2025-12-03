@@ -29,7 +29,10 @@
 ##
 [![My Skills](https://skillicons.dev/icons?i=devto,linux,py,c,js,fastapi,php,mysql,bash,vscode,aws,rabbitmq,nginx,docker,git&theme=light)](#)
 
+<h2>Badges</h2>
 <!--START_SECTION:badges-->
+<a href="https://www.credly.com/badges/2e6257bd-b758-4b82-b505-50cffe6d7129" title="AWS Academy Educator"><img src="https://images.credly.com/size/100x100/images/e7bf6727-22cf-45d6-ad9c-76ab57c3f11b/image.png" alt="AWS Academy Educator"></a>
+<a href="https://www.credly.com/badges/f8cfa24f-152e-4616-83e5-0104e201e4b0" title="Ethical Hacker"><img src="https://images.credly.com/size/100x100/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" alt="Ethical Hacker"></a>
 <!--END_SECTION:badges-->
 
 
