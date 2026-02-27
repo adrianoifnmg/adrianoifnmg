@@ -20,6 +20,7 @@
 [![badge](https://img.shields.io/badge/_SISTEMAS_DE_INFORMAÇÃO_-_SISTEMAS_DISTRIBUÍDOS_-E7ECF0)](https://github.com/adrianoifnmg/SistemasDistribuidos)
 
 **`ETC $> `**
+[`Produção Técnica/Softwares`](https://github.com/adrianoifnmg/softwares) 
 [`Dissertações`](https://github.com/adrianoifnmg/Dissertacoes) 
 [`Fundamentos Eletrônica`](https://github.com/adrianoifnmg/FundamentosEletronica) 
 [`CPBR 15`](https://github.com/adrianoifnmg/CampusParty15)
