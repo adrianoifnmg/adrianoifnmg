@@ -21,7 +21,7 @@
 
 **`ETC $> `**
 [`Produção Técnica/Softwares`](https://github.com/adrianoifnmg/softwares) 
-[`Dissertações`](https://github.com/adrianoifnmg/Dissertacoes) 
+[`Produção Acadêmica/Dissertações`](https://github.com/adrianoifnmg/Dissertacoes) 
 [`Fundamentos Eletrônica`](https://github.com/adrianoifnmg/FundamentosEletronica) 
 [`CPBR 15`](https://github.com/adrianoifnmg/CampusParty15)
 [`GeoZone`](https://github.com/adrianoifnmg/geozone)
