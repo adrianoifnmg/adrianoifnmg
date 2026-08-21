@@ -9,15 +9,15 @@
 
 ## *🄳🄸🅂🄲🄸🄿🄻🄸🄽🄰🅂*
 
-[![badge](https://img.shields.io/badge/_SISTEMAS_DE_INFORMAÇÃO_-_ESTRUTURAS_DE_DADOS_1_-21842e)](https://github.com/adrianoifnmg/EstruturasDeDados1)
+[![badge](https://img.shields.io/badge/_SISTEMAS_DE_INFORMAÇÃO_|_2º_P._-_ESTRUTURAS_DE_DADOS_1_-21842e)](https://github.com/adrianoifnmg/EstruturasDeDados1)
 <br />
-[![badge](https://img.shields.io/badge/_SISTEMAS_DE_INFORMAÇÃO_-_REDES_DE_COMPUTADORES_-21842e)](https://github.com/adrianoifnmg/RedesComputadores) 
+[![badge](https://img.shields.io/badge/_SISTEMAS_DE_INFORMAÇÃO_|_4º_P._-_REDES_DE_COMPUTADORES_-21842e)](https://github.com/adrianoifnmg/RedesComputadores) 
 <br /> 
-[![badge](https://img.shields.io/badge/_SISTEMAS_DE_INFORMAÇÃO_-_SISTEMAS_DISTRIBUÍDOS_-21842e)](https://github.com/adrianoifnmg/SistemasDistribuidos)
+[![badge](https://img.shields.io/badge/_SISTEMAS_DE_INFORMAÇÃO_|_6º_P._-_SISTEMAS_DISTRIBUÍDOS_-21842e)](https://github.com/adrianoifnmg/SistemasDistribuidos)
 <br /> 
-[![badge](https://img.shields.io/badge/_SISTEMAS_DE_INFORMAÇÃO_-_ESTRUTURAS_DE_DADOS_2_-E7ECF0)](https://github.com/adrianoifnmg/EstruturasDeDados2)
+[![badge](https://img.shields.io/badge/_SISTEMAS_DE_INFORMAÇÃO_|_3º_P._-_ESTRUTURAS_DE_DADOS_2_-E7ECF0)](https://github.com/adrianoifnmg/EstruturasDeDados2)
 <br /> 
-[![badge](https://img.shields.io/badge/_SISTEMAS_DE_INFORMAÇÃO_-_ADMINISTRAÇÃO_DE_REDES_-E7ECF0)](https://github.com/adrianoifnmg/AdministracaoRedes)
+[![badge](https://img.shields.io/badge/_SISTEMAS_DE_INFORMAÇÃO_|_5º_P._-_ADMINISTRAÇÃO_DE_REDES_-E7ECF0)](https://github.com/adrianoifnmg/AdministracaoRedes)
 
 **`ETC $> `**
 [`Produção Técnica/Softwares`](https://github.com/adrianoifnmg/softwares) 
