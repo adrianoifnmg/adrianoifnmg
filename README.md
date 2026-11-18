@@ -32,8 +32,8 @@
 
 <h2>Badges</h2>
 <!--START_SECTION:badges-->
-<a href="https://www.credly.com/users/adriano-prates" title="AWS Academy Educator"><img src="https://images.credly.com/size/80x80/images/e7bf6727-22cf-45d6-ad9c-76ab57c3f11b/image.png" alt="AWS Academy Educator"></a>
-<a href="https://www.credly.com/users/adriano-prates" title="Ethical Hacker"><img src="https://images.credly.com/size/80x80/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" alt="Ethical Hacker"></a>
+<a href="https://www.credly.com/users/adriano-prates" title="AWS Academy Educator"><img src="https://images.credly.com/size/80x80/images/e7bf6727-22cf-45d6-ad9c-76ab57c3f11b/image.png" alt="AWS Academy Educator" width="80" height="80"></a>
+<a href="https://www.credly.com/users/adriano-prates" title="Ethical Hacker"><img src="https://images.credly.com/size/80x80/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" alt="Ethical Hacker" width="80" height="80"></a>
 <!--END_SECTION:badges-->
 
 
