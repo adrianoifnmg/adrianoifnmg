@@ -32,6 +32,7 @@
 
 <h2>Badges</h2>
 <!--START_SECTION:badges-->
+<a href="https://www.credly.com/users/adriano-prates" title="AWS Cloud Foundations"><img src="https://images.credly.com/size/340x340/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" alt="AWS Cloud Foundations" width="80" height="80"></a>
 <a href="https://www.credly.com/users/adriano-prates" title="AWS Academy Educator"><img src="https://images.credly.com/size/80x80/images/e7bf6727-22cf-45d6-ad9c-76ab57c3f11b/image.png" alt="AWS Academy Educator" width="80" height="80"></a>
 <a href="https://www.credly.com/users/adriano-prates" title="Ethical Hacker"><img src="https://images.credly.com/size/80x80/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" alt="Ethical Hacker" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/34cfd3a3-d271-4880-a1a6-9e8e6412f189" title="Network Technician"><img src="https://images.credly.com/size/680x680/images/978f88dc-c247-4093-9d39-6efac3651297/image.png" alt="Network Technician" width="80" height="80"></a>
